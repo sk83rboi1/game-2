@@ -220,4 +220,3 @@ int main() {
     cout << "\nGAME OVER" << endl;
     return 0;
 }
-s
